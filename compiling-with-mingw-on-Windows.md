@@ -1,1 +1,1 @@
-cmake -G "MinGW Makefiles" -D SWIG_MATLAB=ON ..
+`cmake -G "MinGW Makefiles" -D SWIG_MATLAB=ON ..`
