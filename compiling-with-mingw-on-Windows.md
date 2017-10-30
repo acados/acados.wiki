@@ -1,0 +1,1 @@
+cmake -G "MinGW Makefiles" -D SWIG_MATLAB=ON ..
