@@ -1,2 +1,4 @@
-- Commit everything that is required for the new release (only the latest commit can generate a new version)
-- Tag the commit with the desired version number, e.g., git tag v0.1.1
+- Commit everything that is required for the new release
+- Tag the commit with the desired version number, e.g., git tag v1.0.0
+- Version number should comply with semantic versioning https://semver.org
+- git push --tags (travis will build a new release based on tag name)
