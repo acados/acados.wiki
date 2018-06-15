@@ -1,0 +1,2 @@
+- Commit everything that is required for the new release (only the latest commit can generate a new version)
+- Tag the commit with the desired version number, e.g., git tag v0.1.1
