@@ -5,7 +5,7 @@
     To build:
     `cmake --build .`
 
-2. Using MinGW (required for matlab/python interface since casadi ships binaries compiled with MinGW. Note that the same MinGW version is reqired) 
+2. Using MinGW (required for matlab/python interface since casadi ships binaries compiled with MinGW. Note that the same MinGW version is required) 
 
     `cmake -G "MinGW Makefiles" -D SWIG_MATLAB=ON ..`
 
