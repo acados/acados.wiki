@@ -7,6 +7,8 @@ Currently, casadi must be compiled from sources (with the same compiler as acado
 * Go for a short walk
 
 * Checkout version 3.4.0
+    
+    `cd casadi`
 
     `git checkout 3.4.0`
 
