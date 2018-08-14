@@ -1,7 +1,15 @@
 Currently, casadi must be compiled from sources (with the same compiler as acados) to work on mac.
 
 * Clone casadi
+
+    `git clone https://github.com/casadi/casadi.git`
+
+* Go for a short walk
+
 * Checkout version 3.4.0
+
+    `git checkout 3.4.0`
+
 * Build casadi from sources, with python interface:
 
     `mkdir build && cd build`
@@ -10,7 +18,8 @@ Currently, casadi must be compiled from sources (with the same compiler as acado
 
     `make -j 4 && make install`
 
-* Add casadi and acados install folders to your PYTHONPATH
+* Go for a long walk
 
+* Add casadi and acados install folders to your PYTHONPATH
 
 
