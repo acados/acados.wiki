@@ -15,15 +15,23 @@ There are three types of models used in acados integrators:
 
 ### Define your model structure in Matlab
 Generally you should first start with CasADi symbolic variables representing x, xdot, z, u. Hereby it is best practice to create each component of the vector separately and giving it a name. You should create Matlab function taking
-/examples/c/pendulum_model/export_pendulum_ode_model.m
+
+`/examples/c/pendulum_model/export_pendulum_ode_model.m`
+
 as a template to generate your model.
 NOTE: The field `f_expl` only has to be set if you want to use option 2 in the section above. If you want to use option 1 or 3 setting `f_impl` is sufficient.
 
 ### Generate C Code
-Sticking to the enumeration in the first paragraph you should use the following file (in the same folder) to generate C Code for your model depending on which integrator you want to use.
-1. `generate_as_implicit_dae.m`
-2. `generate_as_explicit_ode.m`
-3. `todo`
+To generate C Code for your model you should use the file
+
+`/examples/c/pendulum_model/generate_C_model.m`
+
+as a Template. Depending on which integrator/type of model you want to use, see "Types of models in acados" section. Un/comment the three sections accordingly.
+
 
 ### Using the model with acados
-For this we refer to the `acados/examples/c/` folder, where examples for simulation and NMPC schemes can be found.
+For this we refer to the 
+
+[`acados/examples/c/`](https://github.com/acados/acados/tree/master/examples/c)
+
+folder, where examples for simulation and NMPC schemes can be found.
