@@ -11,7 +11,8 @@ There are three types of models used in acados integrators:
 3. GNSF models: 
    - Model formulation needed to use the structure exploiting implicit integrator `sim_gnsf`
    - Can be generated automatically from implicit models, for models in SX CasADi variables
-   - For the exact model format, the user is referred to the Master thesis of Jonathan Frey, or for an overview go here: https://github.com/acados/acados/pull/305
+   - The exact model format is described [here](https://github.com/acados/acados/files/2318322/gnsf_structure.pdf). 
+For more information on the scheme, the user is referred to the Master thesis of Jonathan Frey.
 
 ### Define your model structure in Matlab
 Generally you should first start with CasADi symbolic variables representing x, xdot, z, u. Hereby it is best practice to create each component of the vector separately and giving it a name. You should create Matlab function taking
