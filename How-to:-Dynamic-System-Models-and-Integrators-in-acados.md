@@ -1,6 +1,6 @@
 ### You are new to acados? You want to start using it with your dynamic system model of choice?! This is a guide for you!!!
 
-It is recommended to use CasADi (3.4.0) from Matlab to generate the C Code needed to simulate your model.
+It is recommended to use CasADi (3.4.x) from Matlab to generate the C Code needed to simulate your model.
 ### Types of models in acados
 There are three types of models used in acados integrators:
 1. implicit models: in the form `f_impl`(x, xdot, u, [z])  
