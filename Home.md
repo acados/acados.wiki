@@ -1,6 +1,6 @@
-Welcome to the acados wiki!
+Thanks for using acados!
 
-Here are links to some useful pages that might help you getting started:
-* [Export C Code for your dynamic system model](https://github.com/acados/acados/wiki/How-to:-Dynamic-System-Models-and-Integrators-in-acados)
-* [Windows: How to compile](https://github.com/acados/acados/wiki/compiling-on-Windows)
-* [Mac: Using acados with python3 interface](https://github.com/acados/acados/wiki/acados-with-python-interface-on-mac)
+This wiki is not actively maintained.
+
+Documentation can be found here: [docs.acados.org](https://docs.acados.org/index.html)
+Questions can be posted in our forum: [discourse.acados.org](https://discourse.acados.org/)
